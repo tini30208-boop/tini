@@ -55,9 +55,9 @@ git push -u origin main
 
 ## Format Pengumpulan
 ```
-NAMA        : ...
-NIM         : ...
-KODE KELAS  : ...
+NAMA        : TINI
+NIM         : 241011402513
+KODE KELAS  : 05TPLK004
 DATASET     : Student Performance (Portugis) - UCI
 Streamlit Link : https://nama-app-kamu.streamlit.app/
 ```
